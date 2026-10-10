@@ -143,13 +143,18 @@ const Hero = () => {
                                     <span>Cotizar por WhatsApp</span>
                                 </a>
 
-                                <a
-                                    href="#planes"
-                                    className="px-5 py-3 rounded-full font-bold text-xs sm:text-sm text-white bg-[#0d0d12] border border-white/20 hover:border-white/40 transition-all duration-300 flex items-center justify-center gap-1.5"
-                                >
-                                    <span>Ver planes y precios</span>
-                                    <span>→</span>
-                                </a>
+                                <div className="relative inline-flex flex-col items-center">
+                                    <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider bg-[#ec5b99] text-white shadow-[0_2px_10px_rgba(236,91,153,0.5)] border border-white/20 whitespace-nowrap z-10 animate-pulse">
+                                        Descuento exclusivo
+                                    </span>
+                                    <a
+                                        href="#planes"
+                                        className="px-5 py-3 rounded-full font-bold text-xs sm:text-sm text-white bg-[#0d0d12] border border-[#ec5b99]/40 hover:border-[#ec5b99] hover:bg-[#ec5b99]/10 transition-all duration-300 flex items-center justify-center gap-1.5 shadow-sm"
+                                    >
+                                        <span>Cotiza en 1 minuto</span>
+                                        <span>→</span>
+                                    </a>
+                                </div>
                             </motion.div>
                         </div>
 
@@ -253,13 +258,18 @@ const Hero = () => {
                             <span>Cotizar por WhatsApp</span>
                         </a>
 
-                        <a
-                            href="#planes"
-                            className="px-3 py-2.5 rounded-xl font-bold text-[10px] sm:text-xs text-white bg-[#0d0d12]/90 border border-white/20 hover:border-white/40 flex items-center justify-center gap-1 flex-1 max-w-[140px]"
-                        >
-                            <span>Ver planes y precios</span>
-                            <span>→</span>
-                        </a>
+                        <div className="relative flex-1 max-w-[150px] flex flex-col items-center">
+                            <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 px-1.5 py-0.2 rounded-full text-[8px] font-black uppercase tracking-wider bg-[#ec5b99] text-white shadow-sm whitespace-nowrap z-10 border border-white/10 animate-pulse">
+                                Descuento exclusivo
+                            </span>
+                            <a
+                                href="#planes"
+                                className="w-full px-2.5 py-2.5 rounded-xl font-bold text-[10px] sm:text-xs text-white bg-[#0d0d12]/95 border border-[#ec5b99]/40 hover:border-[#ec5b99] flex items-center justify-center gap-1 shadow-sm"
+                            >
+                                <span>Cotiza en 1 minuto</span>
+                                <span>→</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
