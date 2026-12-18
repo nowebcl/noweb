@@ -27,9 +27,7 @@ const CustomQuote = () => {
                     <motion.a
                         whileHover={{ y: -2, scale: 1.02 }}
                         whileTap={{ y: 1, scale: 0.98 }}
-                        href="https://cotizador.noweb.cl/"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="/cotizador"
                         className="mt-6 inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-[14px] font-[950] text-sm text-white border-0 bg-gradient-to-r from-[#b53cff] via-[#ff3d9a] to-[#00d4ff] shadow-[0_18px_55px_rgba(181,60,255,0.22),0_18px_55px_rgba(0,212,255,0.16)] transition-all cursor-pointer relative z-10 select-none group"
                     >
                         <svg className="w-[18px] h-[18px] group-hover:rotate-12 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">

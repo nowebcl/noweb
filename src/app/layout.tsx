@@ -1,15 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Raleway } from "next/font/google";
+import { Anton, Inter } from "next/font/google";
 import "./globals.css";
 
-const raleway = Raleway({
-  variable: "--font-raleway",
+const anton = Anton({
+  weight: "400",
+  variable: "--font-anton",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#05050b",
+  themeColor: "#000000",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -17,14 +24,17 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.noweb.cl"),
-  title: "Diseño de Páginas Web en Puerto Montt | Noweb Labs",
-  description: "Agencia de diseño y desarrollo de páginas web en Puerto Montt, Puerto Varas y Región de Los Lagos. Creamos sitios web ultra rápidos, tiendas online e-commerce y SEO local.",
+  title: "Sistemas Web, Automatización e IA en Puerto Montt | Noweb Labs",
+  description:
+    "Automatización, bots de WhatsApp con IA, desarrollo web en Next.js y tiendas online en Puerto Montt, Puerto Varas y Región de Los Lagos. Soluciones a medida para empresas en todo Chile.",
   keywords: [
     "Diseño de páginas web en Puerto Montt",
     "Páginas web Puerto Montt",
     "Diseño web Puerto Montt",
     "Desarrollo web Puerto Montt",
     "Creación de páginas web Puerto Montt",
+    "Bots de WhatsApp IA Chile",
+    "Automatización para empresas Puerto Montt",
     "Páginas web Puerto Varas",
     "Diseño web Puerto Varas",
     "Páginas web Frutillar",
@@ -69,10 +79,11 @@ export const metadata: Metadata = {
     google: "YRSyqkg95tHwAWE3vdOjq8OJUUavzL9NgGenhUTlI8c",
   },
   openGraph: {
-    title: "Diseño de Páginas Web en Puerto Montt | Noweb Labs",
-    description: "Agencia de diseño de páginas web, tiendas online y posicionamiento SEO en Puerto Montt, Puerto Varas y Región de Los Lagos. Entrega rápida y soporte local.",
+    title: "Sistemas Web e IA para Empresas | Noweb Labs Puerto Montt",
+    description:
+      "Automatización, bots de WhatsApp con IA, sitios web de alto rendimiento y tiendas online en Puerto Montt, Puerto Varas y Región de Los Lagos.",
     url: "https://www.noweb.cl",
-    siteName: "Noweb Labs - Diseño Web Puerto Montt",
+    siteName: "Noweb Labs - Sistemas Web e IA Puerto Montt",
     locale: "es_CL",
     type: "website",
     images: [
@@ -80,14 +91,15 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Diseño de Páginas Web en Puerto Montt - Noweb Labs",
+        alt: "Sistemas Web e IA para Empresas en Puerto Montt - Noweb Labs",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Diseño de Páginas Web en Puerto Montt | Noweb Labs",
-    description: "Agencia de páginas web y tiendas online en Puerto Montt, Puerto Varas y Región de Los Lagos.",
+    title: "Sistemas Web e IA para Empresas | Noweb Labs",
+    description:
+      "Automatización, bots de WhatsApp y desarrollo web a medida en Puerto Montt, Puerto Varas y todo Chile.",
     images: ["/og-image.jpg"],
   },
   other: {
@@ -108,12 +120,13 @@ export default function RootLayout({
         "@type": "WebSite",
         "@id": "https://www.noweb.cl/#website",
         "url": "https://www.noweb.cl",
-        "name": "Noweb Labs | Diseño de Páginas Web en Puerto Montt",
-        "description": "Agencia líder en diseño de páginas web, tiendas online e-commerce y posicionamiento SEO en Puerto Montt, Puerto Varas y Región de Los Lagos.",
+        "name": "Noweb Labs | Sistemas Web, Automatización e IA en Puerto Montt",
+        "description":
+          "Agencia de desarrollo web en Next.js, bots de WhatsApp con IA, automatización y posicionamiento SEO en Puerto Montt, Puerto Varas y Región de Los Lagos.",
         "inLanguage": "es-CL",
         "publisher": {
-          "@id": "https://www.noweb.cl/#organization"
-        }
+          "@id": "https://www.noweb.cl/#organization",
+        },
       },
       {
         "@type": ["LocalBusiness", "ProfessionalService"],
@@ -125,74 +138,75 @@ export default function RootLayout({
           "@type": "ImageObject",
           "url": "https://www.noweb.cl/logo.png",
           "width": 220,
-          "height": 70
+          "height": 70,
         },
         "image": "https://www.noweb.cl/og-image.jpg",
         "telephone": "+56987843957",
         "priceRange": "$$",
         "currenciesAccepted": "CLP",
-        "paymentAccepted": "Transferencia bancaria, Webpay Plus, Mercado Pago, Tarjeta de Crédito, Débito",
+        "paymentAccepted":
+          "Transferencia bancaria, Webpay Plus, Mercado Pago, Tarjeta de Crédito, Débito",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Puerto Montt",
           "addressRegion": "Región de Los Lagos",
-          "addressCountry": "CL"
+          "addressCountry": "CL",
         },
         "areaServed": [
           {
             "@type": "City",
             "name": "Puerto Montt",
-            "sameAs": "https://www.wikidata.org/wiki/Q36214"
+            "sameAs": "https://www.wikidata.org/wiki/Q36214",
           },
           {
             "@type": "City",
             "name": "Puerto Varas",
-            "sameAs": "https://www.wikidata.org/wiki/Q51605"
+            "sameAs": "https://www.wikidata.org/wiki/Q51605",
           },
           {
             "@type": "City",
             "name": "Frutillar",
-            "sameAs": "https://www.wikidata.org/wiki/Q10006"
+            "sameAs": "https://www.wikidata.org/wiki/Q10006",
           },
           {
             "@type": "City",
             "name": "Llanquihue",
-            "sameAs": "https://www.wikidata.org/wiki/Q14470"
+            "sameAs": "https://www.wikidata.org/wiki/Q14470",
           },
           {
             "@type": "City",
             "name": "Osorno",
-            "sameAs": "https://www.wikidata.org/wiki/Q51061"
+            "sameAs": "https://www.wikidata.org/wiki/Q51061",
           },
           {
             "@type": "AdministrativeArea",
             "name": "Chiloé",
-            "sameAs": "https://www.wikidata.org/wiki/Q192931"
+            "sameAs": "https://www.wikidata.org/wiki/Q192931",
           },
           {
             "@type": "AdministrativeArea",
             "name": "Región de Los Lagos",
-            "sameAs": "https://www.wikidata.org/wiki/Q2179"
+            "sameAs": "https://www.wikidata.org/wiki/Q2179",
           },
           {
             "@type": "Country",
             "name": "Chile",
-            "sameAs": "https://www.wikidata.org/wiki/Q298"
-          }
+            "sameAs": "https://www.wikidata.org/wiki/Q298",
+          },
         ],
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
             "opens": "09:00",
-            "closes": "19:00"
+            "closes": "19:00",
           },
           {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Saturday"],
             "opens": "10:00",
-            "closes": "14:00"
-          }
+            "closes": "14:00",
+          },
         ],
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -200,67 +214,51 @@ export default function RootLayout({
           "bestRating": "5",
           "worstRating": "1",
           "ratingCount": "99",
-          "reviewCount": "99"
+          "reviewCount": "99",
         },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Planes de Diseño y Desarrollo de Páginas Web en Puerto Montt",
+          "name": "Soluciones Web, Automatización e IA en Puerto Montt",
           "itemListElement": [
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Web One Shot para Pymes",
-                "description": "Presencia web ágil, profesional y lista en 1 día hábil con hosting y dominio incluido."
+                "name": "Bot WhatsApp IA",
+                "description":
+                  "Asistente automatizado 24/7 en WhatsApp que responde en segundos, cotiza, califica clientes y agenda reuniones.",
               },
-              "price": "89990",
-              "priceCurrency": "CLP"
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Landing Page Administrable",
-                "description": "Sitio web autoadministrable con panel fácil de usar para control de servicios y productos."
+                "name": "Sistema de Captación",
+                "description":
+                  "Landing page de alta velocidad, optimización de ficha Google Maps y panel de seguimiento de leads.",
               },
-              "price": "149980",
-              "priceCurrency": "CLP"
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Tienda Online Fast Shop E-commerce",
-                "description": "Tienda en línea ultrarrápida tipo Shopify con pasarela Webpay Plus / Mercado Pago sin comisiones mensuales."
+                "name": "Web B2B y Tienda Online",
+                "description":
+                  "Sitios corporativos y catálogos dinámicos autoadministrables en Next.js y React con Webpay y Mercado Pago.",
               },
-              "price": "249980",
-              "priceCurrency": "CLP"
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Página Web para Inmobiliarias",
-                "description": "Plataforma especializada en gestión y publicación de propiedades en Puerto Montt y el sur de Chile."
+                "name": "Automatización Interna",
+                "description":
+                  "Cotizadores y reportes PDF automáticos, alertas directas a WhatsApp o correo e integración de sistemas internos.",
               },
-              "price": "350000",
-              "priceCurrency": "CLP"
             },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Tienda Online Full Profesional",
-                "description": "Solución de e-commerce completa y escalable con productos ilimitados, gestión de stock e integración de pagos."
-              },
-              "price": "460000",
-              "priceCurrency": "CLP"
-            }
-          ]
+          ],
         },
-        "sameAs": [
-          "https://www.instagram.com/noweb.dev/"
-        ]
+        "sameAs": ["https://www.instagram.com/noweb.dev/"],
       },
       {
         "@type": "FAQPage",
@@ -268,55 +266,61 @@ export default function RootLayout({
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Cuánto tiempo demora crear mi página web en Puerto Montt?",
+            "name": "¿Cuánto tiempo demora crear mi página web o sistema?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El tiempo mínimo de entrega es de 1 a 2 días hábiles en planes para pymes (Web One Shot). En proyectos más grandes, tiendas online o desarrollo a medida, los tiempos van de 4 a 15 días hábiles."
-            }
+              "text":
+                "Dependiendo del alcance, los proyectos toman entre 2 días hábiles en sistemas de captación y hasta 15 días hábiles en tiendas online, bots con IA o desarrollo a medida.",
+            },
           },
           {
             "@type": "Question",
-            "name": "¿Tengo que pagar mensualidad por mi página web?",
+            "name": "¿Tengo que pagar mensualidad?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Nuestros planes son de pago único. El primer año incluye dominio y hosting; a partir del segundo año solo renuevas los costos directos de servidor y dominio."
-            }
+              "text":
+                "Los sitios web y tiendas online tienen un pago único de desarrollo (dominio y hosting incluidos el primer año). Los bots con IA, automatizaciones y sistemas conectados a servidores o APIs operan con un plan mensual de soporte, servidor y operación continua.",
+            },
           },
           {
             "@type": "Question",
             "name": "¿Incluyen hosting y dominio?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí. Incluimos dominio (.cl o .com) y hosting por el primer año en todos nuestros planes."
-            }
+              "text":
+                "Sí. Incluimos dominio (.cl o .com) y hosting por el primer año en nuestros proyectos web.",
+            },
           },
           {
             "@type": "Question",
             "name": "¿Puedo actualizar el contenido yo mismo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí. Entregamos sitios web autoadministrables con paneles modernos e intuitivos, y te capacitamos para que puedas cambiar textos, fotos y productos sin depender de nadie."
-            }
+              "text":
+                "Sí. Entregamos sitios web autoadministrables con paneles modernos e intuitivos, y te capacitamos para que puedas cambiar textos, fotos y productos sin depender de nadie.",
+            },
           },
           {
             "@type": "Question",
-            "name": "¿Mi página web se verá bien en celulares y tablets?",
+            "name": "¿Mi página se verá bien en celulares?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí. Todos los sitios se desarrollan con arquitectura 100% responsive, optimizados para velocidad en celulares y con botones directos de contacto por WhatsApp y llamada."
-            }
+              "text":
+                "Sí. Todos los sitios se desarrollan 100% responsive para que se vean perfectos en celular, tablet y computador.",
+            },
           },
           {
             "@type": "Question",
-            "name": "¿Tienen atención para clientes en Puerto Montt y otras regiones?",
+            "name": "¿Trabajan con clientes fuera de Puerto Montt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí, brindamos atención y soporte personalizado por WhatsApp y reuniones virtuales vía Google Meet o presenciales coordinadas para clientes de Puerto Montt, Puerto Varas, Frutillar, Osorno, Chiloé y todo Chile."
-            }
-          }
-        ]
-      }
-    ]
+              "text":
+                "Sí, brindamos atención y soporte personalizado por WhatsApp y reuniones virtuales vía Google Meet para clientes de Puerto Montt, Puerto Varas, Frutillar, Osorno, Chiloé y todo Chile.",
+            },
+          },
+        ],
+      },
+    ],
   };
 
   return (
@@ -329,10 +333,9 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
         />
       </head>
-      <body className={`${raleway.variable} font-sans antialiased`}>
+      <body className={`${anton.variable} ${inter.variable} font-sans antialiased bg-black text-white`}>
         {children}
       </body>
     </html>
   );
 }
-
